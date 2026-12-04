@@ -72,7 +72,7 @@ MODES = ("untraced", "traced")
 # runs 46690757306, 46725684886, 46732415244; sparse KV dispatch).
 # Re-centred on the layer with all_to_all_matmul (early-Q stem and wkv_b2), from the CI runs that measured them faster
 # than the old targets (mean of the runs; a value at the band edge in only one run: midway to the old lower bound):
-# Galaxy 4x4 K3.1 (run 47162601373), Galaxy 4x4 subtorus GLM-5.3 (47162601373, 47319926921), LoudBox K3.1
+# Galaxy 4x4 K3.1 (run 47162601373), Galaxy 4x4 subtorus GLM-5.3 (47162601373, 47319926921, 47343082450), LoudBox K3.1
 # (47162592606, 47319931980).
 _TARGETS_MS = {
     "Galaxy": {
@@ -87,8 +87,8 @@ _TARGETS_MS = {
     },
     "Galaxy 4x4 subtorus": {
         "kimi_k3_1": (2.97, 2.80, 6.62, 6.37),
-        "glm_5_3": (2.46, 2.15, 6.29, 5.68),
-        "glm_5_3-no_indexer": (1.72, 1.47, 1.77, 1.50),
+        "glm_5_3": (2.46, 2.13, 6.29, 5.70),
+        "glm_5_3-no_indexer": (1.72, 1.47, 1.77, 1.51),
     },
     "LoudBox": {
         # Mean across three runs with a populated, seeded synthetic prefix.
