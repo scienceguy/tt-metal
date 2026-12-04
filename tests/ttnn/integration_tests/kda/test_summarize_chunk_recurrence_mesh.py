@@ -11,13 +11,13 @@ import torch
 
 import ttnn
 from tt_py_test_utils_common.utility_functions import run_for_blackhole
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.recurrent_chunk_scan_test_utils import (
+from tests.ttnn.integration_tests.kda.recurrent_chunk_scan_test_utils import (
     device_protocol,
     host_protocol,
     pack_summary,
     summary_oracle,
 )
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.kda_test_utils import (
+from tests.ttnn.integration_tests.kda.kda_test_utils import (
     assert_accurate,
     assert_bit_identical,
 )

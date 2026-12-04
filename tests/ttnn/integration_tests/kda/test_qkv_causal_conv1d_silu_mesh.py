@@ -10,15 +10,15 @@ import torch
 
 import ttnn
 from tt_py_test_utils_common.utility_functions import run_for_blackhole
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.kda_test_utils import (
+from tests.ttnn.integration_tests.kda.kda_test_utils import (
     assert_accurate,
     encode_tail,
     make_actual_start,
     qkv_device_inputs,
     qkv_reference,
 )
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.recurrent_chunk_scan_test_utils import to_device
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.sequence_parallel_test_utils import (
+from tests.ttnn.integration_tests.kda.recurrent_chunk_scan_test_utils import to_device
+from tests.ttnn.integration_tests.kda.sequence_parallel_test_utils import (
     assert_immutable,
     device_shards,
     sp_rank,

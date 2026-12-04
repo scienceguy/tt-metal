@@ -5,7 +5,7 @@ import pytest
 import torch
 import ttnn
 
-from tests.ttnn.nightly.unit_tests.operations.experimental.kda.kda_test_utils import (
+from tests.ttnn.integration_tests.kda.kda_test_utils import (
     golden_floor,
     nrmse,
     assert_accurate,
