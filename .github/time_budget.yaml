@@ -456,8 +456,10 @@ models:
     # +2: Kimi-K3 MoonViT-V2 module job adds full-model small-image accuracy and traced perf (10 -> 12).
     # +20 (PR #67237): the Kimi-K3 / K3.1 long-context accuracy 1M job (nightly and on dispatch with
     # k3_accuracy_suite).
-    bh_sc1: 2341
-    bh_sc1_high_power: 650
+    # +104 / -104: the GLM-5.3 MTP accuracy sections move off the high-power GLM-5.3 MTP SC1 job (120) into their own
+    # 8 kW job (104).
+    bh_sc1: 2445
+    bh_sc1_high_power: 546
     bh_sc4: 60
     wh_n150: 500
     wh_n150_civ2: 300
