@@ -70,6 +70,10 @@ MODES = ("untraced", "traced")
 # Galaxy 4x4 subtorus: GLM-5.3 on the GLM chunked perf leg's 14 kW CI hosts; K3.1 has no CI leg, measured on a
 # subtorus-cabled Galaxy. GLM-5.3 Galaxy and Galaxy 4x4 subtorus entries: mean of three GLM chunked perf legs (dispatch
 # runs 46690757306, 46725684886, 46732415244; sparse KV dispatch).
+# Re-centred on the layer with all_to_all_matmul (early-Q stem and wkv_b2), from the CI runs that measured them faster
+# than the old targets (mean of the runs; a value at the band edge in only one run: midway to the old lower bound):
+# Galaxy 4x4 K3.1 (run 47162601373), Galaxy 4x4 subtorus GLM-5.3 (47162601373, 47319926921), LoudBox K3.1
+# (47162592606, 47319931980).
 _TARGETS_MS = {
     "Galaxy": {
         "kimi_k3_1": (2.59, 2.15, 6.04, 5.72),
@@ -77,18 +81,18 @@ _TARGETS_MS = {
         "glm_5_3-no_indexer": (1.90, 1.54, 1.96, 1.58),
     },
     "Galaxy 4x4": {
-        "kimi_k3_1": (3.01, 2.80, 7.00, 6.76),
+        "kimi_k3_1": (2.62, 2.43, 6.65, 6.34),
         "glm_5_3": (2.91, 2.60, 6.96, 6.59),
         "glm_5_3-no_indexer": (2.23, 1.91, 2.15, 2.02),
     },
     "Galaxy 4x4 subtorus": {
         "kimi_k3_1": (2.97, 2.80, 6.62, 6.37),
-        "glm_5_3": (2.60, 2.29, 6.29, 5.91),
-        "glm_5_3-no_indexer": (1.85, 1.64, 1.98, 1.68),
+        "glm_5_3": (2.46, 2.15, 6.29, 5.68),
+        "glm_5_3-no_indexer": (1.72, 1.47, 1.77, 1.50),
     },
     "LoudBox": {
         # Mean across three runs with a populated, seeded synthetic prefix.
-        "kimi_k3_1": (2.28, 2.09, 3.40, 3.22),
+        "kimi_k3_1": (2.07, 1.90, 3.22, 3.05),
         "glm_5_3": (2.17, 1.89, 3.24, 2.95),
         "glm_5_3-no_indexer": (1.71, 1.64, 2.40, 2.32),
     },
